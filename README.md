@@ -36,7 +36,6 @@ learntrack-cli/
 │   └── schema.sql
 │
 ├── reports/
-├── screenshots/
 │
 ├── src/
 │   ├── __init__.py
