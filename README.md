@@ -141,4 +141,4 @@ This project provides practical experience with:
 
 **Nosheen Afzal**
 
-Computer Science | Python | PostgreSQL | Web Development
+Computer Science Student | Aspiring Full-Stack Developer
